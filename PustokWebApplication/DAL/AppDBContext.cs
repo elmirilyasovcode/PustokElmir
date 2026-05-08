@@ -1,0 +1,13 @@
+﻿using Microsoft.EntityFrameworkCore;
+using MVCTask__.Models;
+
+namespace MVCTask__.DAL
+{
+    public class AppDBContext : DbContext
+    {
+        public AppDBContext(DbContextOptions<AppDBContext> options) : base(options)
+        {
+        }
+       public  DbSet<Product> Product { get; set; }
+    }
+}
